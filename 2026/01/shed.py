@@ -6,10 +6,15 @@ with open("input.txt") as f:
     ids = f.read().splitlines()
 
 counted = Counter(ids)
+(a, _), (b, _), (c, _), *__, (d, _), (e, _), (f, _) = counted.most_common()
 
-(a, _), (b, _), (c, _) = counted.most_common()[:3]
 print("Part 1:\t", int(a)*int(b)*int(c))
+print("Part 2:\t", int(d)*int(e)*int(f))
 
-(a, _), (b, _), (c, _) = counted.most_common()[-3:]
+# Uten Counter
+uids=set(ids)
+counted = [(ids.count(v), int(v)) for v in uids]
+(_, a), (_, b), (_, c), *__, (_, d), (_, e), (_, f) = sorted(counted)
+print("Part 1:\t", int(d)*int(e)*int(f))
 print("Part 2:\t", int(a)*int(b)*int(c))
 
