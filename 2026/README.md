@@ -11,3 +11,6 @@ Each day can grant you 2 stars if both puzzles are solved.
 |---|:----:|:---:|
 |✔️ [Day 1: Dusty Shed](01) | ⭐️ | ⭐️ |
 |✔️ [Day 2: Fulminating Farmland](02) | ⭐️ | ⭐️ |
+|✔️ Day 3: Foggy Forest | ⭐️ | ⭐️ |
+|✔️ Day 4: Perilous Pier | ⭐️ | ⭐️ |
+|✔️ [Day 5: Rhytmic Factory](05) | ⭐️ | ⭐️ |
